@@ -3,6 +3,8 @@
 ## Basic Usage
 `/log [@player2] [@player3] [@player4]` - This logs a match with you as the winner.  All arguments required.
 
+`/draw [@player2] [@player3] [@player4]` - This logs a draw.  Can be enabled or disable via config.  Points are configurable (see below).  Counts towards raw points but does _not_ count towards your winrate.
+
 `/profile` - Shows your season and server profile.
 
 `/leaderboard {season}` - Shows the leaderboard for the current season.  Optional `season` argument lets you see past season leaderboards.
@@ -50,6 +52,10 @@
 `/config points-gained [amount]` - Amount of points awarded when someone wins a match.  
 
 `/config points-lost [amount]` - Amount of points deducted when someone loses a match.
+
+`/config enable-draws [enabled True|False]` - Enables or disables draw functionality on your server.
+
+`/config points-per-draw [amount]` - Amount of points given per draw.  Given to all players in the logged game.
 
 `/config deck-limit [amount]` - Maximum decks a player can have on their server profile.
 
